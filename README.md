@@ -1,3 +1,7 @@
+## Cut List
+
+None. All the specs were completed within time.
+
 # Tiffin
 
 A single-module Jetpack Compose Android app for ordering daily tiffins from 12 local home kitchens.
@@ -60,54 +64,43 @@ adb shell am start -n shub39.tiffin/.MainActivity
 
 On Windows use `gradlew.bat` instead of `./gradlew`.
 
-## Tests
+## Fixes for the agent code.
 
-```bash
-# JVM unit tests (no device needed)
-./gradlew :app:testDebugUnitTest
-
-# Instrumented tests (requires a connected device/emulator)
-./gradlew :app:connectedDebugAndroidTest
+```kotlin
+@Composable
+fun KitchenList(vm: KitchenViewModel) {
+    var items = mutableListOf<Kitchen>()
+    LaunchedEffect(items) {
+        val res = URL(BASE + "?key=" + "sk_live_9f2c41ab")
+            .readText()
+        items.addAll(parse(res))
+    }
+    LazyColumn { items(items) { KitchenRow(it) } }
+}
 ```
 
-Unit tests cover the subscription model (Free → Trial → Active), billing date formatting, route
-serialization and the ViewModel (launch counting, paywall rules, trial purchase, process-death
-restore, filters and analytics events).
+1. `URL.readtext()` is being called on the main thread. This can cause crashes and one star reviews
+2. We are using in hard coded API key in the client app. This can increase bills as anyone can decompile the app and use the API key for themselves.
+3. The list is not remembered. It is being recalculated on every recomposition. 
+4. The API call fires every time the screen is opened.
 
-## App behaviour
+Corrected Version
 
-- **Home** lists 12 kitchens from `app/src/main/assets/kitchens.json` with All / Veg / Non-veg / Top rated filters.
-- **Kitchen detail** shows the hero card and either the locked weekly menu & delivery slots (unpaid) or the
-  full weekly menu and delivery times (paid), with the "Subscribe — ₹1 today" call to action.
-- **Paywall (₹1 trial):** ₹1 is charged immediately; ₹249/month activates automatically 24 hours later.
-  It opens automatically on the 3rd cold launch while unpaid, and from any subscribe tap.
-  Purchases are simulated with a 700 ms delay.
-- **Persistence:** launch count and trial start time live in DataStore, so the trial, the automatic
-  activation and the "paywall never shown again once paid" rule survive rotation, process death and
-  force-stop. Navigation state and the paywall offer timestamp are mirrored in `SavedStateHandle`.
-- **Analytics:** `Analytics` / `LogcatAnalytics` in `analytics.kt` logs `detail_viewed`,
-  `paywall_viewed`, `paywall_purchase` and `paywall_close` (with the paywall `source`:
-  `first_launch` or `subscribe_button`). Watch them with:
-
-```bash
-adb logcat -s TiffinAnalytics
+```kotlin
+@Composable
+fun KitchenList(vm: KitchenViewModel) {
+    // We can keep the items as a state flow in the view model and 
+    // start collecting them when it is first requested.
+    var items by vm.items.collectAsState()
+    
+    LazyColumn { items(items) { KitchenRow(it) } }
+}
 ```
 
-## Project layout
+## Release Note
 
-```
-app/src/main/java/shub39/tiffin/
-├── analytics.kt              Analytics interface + LogcatAnalytics + event names
-├── data/                     Models, Clock, BillingDate, repositories, AppContainer
-├── mvi/                      TiffinContract (intents/state) and TiffinViewModel
-└── ui/
-    ├── home/                 HomeScreen
-    ├── detail/               DetailScreen
-    ├── paywall/              PaywallScreen
-    ├── navigation/           Route keys, transitions, TiffinNavDisplay
-    ├── components/           Shared Compose components
-    └── theme/                Color, Type, Theme
-app/src/main/assets/kitchens.json   Local kitchen catalogue
-app/src/test/java/shub39/tiffin/    JVM unit tests
-screenshots/                        Screenshots used in this README
-```
+- **Testing before release:** I would Test the UI on different devices and screen sizes. Test the loading states on a mock API and the primary user flow.
+- **Most Likely to break in production:** The subscription flow, mostly because of third party SDKs causing ANRs and crashes. I would Integrate crash logging through analytics or a dedicated logging SDK like posthog
+- **If it did break at 11pm:** I would immediately halt the rollout, Rectify that issue and ship another version. 
+- **Next three things in order:** I would add user reviews with pictures, ability to bookmark and organize kitchens, and comparison options for similar product between different kitchens
+
