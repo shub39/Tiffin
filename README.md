@@ -28,6 +28,16 @@ Captured on a phone in dark theme (files live in [`screenshots/`](screenshots)).
 |------------------------------------------------------------------------------------------------------|
 | <img src="screenshots/home-subscribed.png" width="260" alt="Home screen with the trial active card"> |
 
+### Screen recording
+
+[screenshots/tiffin-demo.mp4](screenshots/tiffin-demo.mp4) — 50 s phone recording (1080×2400):
+
+1. Home (unpaid) → Aai's Kitchen detail with the weekly menu and delivery slots locked.
+2. Subscribe → paywall offer (₹1 today, ₹249 from the named date) → Pay ₹1 → "Charging ₹1…" → "You're in!".
+3. Continue → detail unlocks the trial banner, weekly menu and delivery slots.
+4. Back to Home (trial active), then two cold relaunches — the 3rd launch would auto-open the paywall if still unpaid,
+   and it does not come back. Opening a kitchen afterwards shows the unlocked menu with no subscribe button.
+
 ## Requirements
 
 - Android Studio (a version that supports Android Gradle Plugin 9.5.3)
