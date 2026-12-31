@@ -1,0 +1,232 @@
+{
+  "kitchens": [
+    {
+      "id": "aai-kitchen",
+      "name": "Aai's Kitchen",
+      "cuisine": "Maharashtrian",
+      "pricePerTiffin": 120,
+      "isVeg": true,
+      "rating": 4.8,
+      "description": "Homestyle Maharashtrian thali from a mother-daughter kitchen in Dadar — waran bhaat, poli and a fresh vegetable every day.",
+      "deliverySlots": ["12:30 PM – 1:30 PM", "7:30 PM – 8:30 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Poli", "Pithla", "Bhaat", "Thecha"] },
+        { "day": "Tuesday", "dishes": ["Poli", "Vangi Bhaat", "Kadhi", "Koshimbir"] },
+        { "day": "Wednesday", "dishes": ["Poli", "Batatyachi Bhaji", "Waran Bhaat", "Limbu"] },
+        { "day": "Thursday", "dishes": ["Poli", "Chole", "Bhaat", "Mirchi Thecha"] },
+        { "day": "Friday", "dishes": ["Poli", "Bhakri", "Pithla", "Bhaat", "Shrikhand"] },
+        { "day": "Saturday", "dishes": ["Puri", "Amti", "Bhaat", "Koshimbir"] },
+        { "day": "Sunday", "dishes": ["Poli", "Masale Bhaat", "Kadhi", "Papad"] }
+      ]
+    },
+    {
+      "id": "ammas-rasoi",
+      "name": "Amma's Rasoi",
+      "cuisine": "South Indian",
+      "pricePerTiffin": 110,
+      "isVeg": true,
+      "rating": 4.9,
+      "description": "Crisp dosas, soft idlis and coconut chutney ground fresh every morning by Amma and her two daughters.",
+      "deliverySlots": ["8:00 AM – 9:00 AM", "1:00 PM – 2:00 PM", "8:00 PM – 9:00 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Idli", "Coconut Chutney", "Sambar"] },
+        { "day": "Tuesday", "dishes": ["Masala Dosa", "Chutney", "Rasam"] },
+        { "day": "Wednesday", "dishes": ["Lemon Rice", "Papad", "Curd"] },
+        { "day": "Thursday", "dishes": ["Set Dosa", "Vegetable Kurma"] },
+        { "day": "Friday", "dishes": ["Medu Vada", "Sambar", "Chutney"] },
+        { "day": "Saturday", "dishes": ["Bisibele Bath", "Boondi", "Curd"] },
+        { "day": "Sunday", "dishes": ["Ghee Roast Dosa", "Potato Palya", "Chutney"] }
+      ]
+    },
+    {
+      "id": "biryani-begum",
+      "name": "Biryani Begum",
+      "cuisine": "Hyderabadi",
+      "pricePerTiffin": 180,
+      "isVeg": false,
+      "rating": 4.7,
+      "description": "Slow-cooked dum biryani and mirchi ka salan from a Hyderabadi family kitchen, sealed in a clay handi.",
+      "deliverySlots": ["12:00 PM – 2:00 PM", "7:00 PM – 9:00 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Chicken Dum Biryani", "Mirchi Ka Salan", "Raita"] },
+        { "day": "Tuesday", "dishes": ["Mutton Korma", "Sheermal", "Salad"] },
+        { "day": "Wednesday", "dishes": ["Chicken 65 Biryani", "Raita"] },
+        { "day": "Thursday", "dishes": ["Haleem", "Sheermal", "Onion Salad"] },
+        { "day": "Friday", "dishes": ["Egg Biryani", "Salan", "Raita"] },
+        { "day": "Saturday", "dishes": ["Mutton Dum Biryani", "Salan", "Double Ka Meetha"] },
+        { "day": "Sunday", "dishes": ["Chicken Handi", "Bagara Rice", "Raita"] }
+      ]
+    },
+    {
+      "id": "nanis-tiffin",
+      "name": "Nani's Tiffin",
+      "cuisine": "Gujarati",
+      "pricePerTiffin": 130,
+      "isVeg": true,
+      "rating": 4.6,
+      "description": "A Gujarati thali with phulka, dal, shaak and a sweet — the way Nani has packed lunch boxes for forty years.",
+      "deliverySlots": ["12:00 PM – 1:30 PM", "7:30 PM – 8:30 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Phulka", "Gujarati Dal", "Undhiyu", "Chaas"] },
+        { "day": "Tuesday", "dishes": ["Rotli", "Sev Tameta", "Dal", "Mohanthal"] },
+        { "day": "Wednesday", "dishes": ["Phulka", "Kadhi", "Aloo Shaak", "Chaas"] },
+        { "day": "Thursday", "dishes": ["Rotli", "Dal Dhokli", "Bhinda Nu Shaak"] },
+        { "day": "Friday", "dishes": ["Phulka", "Mag Ni Dal", "Rasiya Pateta", "Shrikhand"] },
+        { "day": "Saturday", "dishes": ["Thepla", "Bataka Nu Shaak", "Chaas"] },
+        { "day": "Sunday", "dishes": ["Puri", "Kheer", "Kadhi", "Aloo Shaak"] }
+      ]
+    },
+    {
+      "id": "dilli-dhaba-ghar",
+      "name": "Dilli Dhaba Ghar",
+      "cuisine": "North Indian",
+      "pricePerTiffin": 150,
+      "isVeg": true,
+      "rating": 4.5,
+      "description": "Smoky tandoori rotis, dal makhani and seasonal sabzis from a family kitchen in Andheri.",
+      "deliverySlots": ["12:30 PM – 2:00 PM", "8:00 PM – 9:30 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Tandoori Roti", "Dal Makhani", "Jeera Rice", "Salad"] },
+        { "day": "Tuesday", "dishes": ["Naan", "Paneer Butter Masala", "Pulao"] },
+        { "day": "Wednesday", "dishes": ["Roti", "Rajma", "Rice", "Onion Salad"] },
+        { "day": "Thursday", "dishes": ["Laccha Paratha", "Chole", "Boondi Raita"] },
+        { "day": "Friday", "dishes": ["Roti", "Aloo Gobi", "Dal Tadka", "Rice"] },
+        { "day": "Saturday", "dishes": ["Naan", "Malai Kofta", "Pulao", "Gulab Jamun"] },
+        { "day": "Sunday", "dishes": ["Puri", "Chana Bhature", "Boondi Raita"] }
+      ]
+    },
+    {
+      "id": "kolkata-cabin",
+      "name": "Kolkata Cabin",
+      "cuisine": "Bengali",
+      "pricePerTiffin": 140,
+      "isVeg": false,
+      "rating": 4.8,
+      "description": "Macher jhol, bhaat and aloo posto cooked with mustard oil, just like a Kolkata barir ranna.",
+      "deliverySlots": ["12:30 PM – 2:00 PM", "8:00 PM – 9:30 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Bhaat", "Macher Jhol", "Aloo Bhaja"] },
+        { "day": "Tuesday", "dishes": ["Bhaat", "Chicken Kosha", "Salad"] },
+        { "day": "Wednesday", "dishes": ["Bhaat", "Aloo Posto", "Dal", "Begun Bhaja"] },
+        { "day": "Thursday", "dishes": ["Bhaat", "Doi Maach", "Aloo Bhaja"] },
+        { "day": "Friday", "dishes": ["Bhaat", "Shorshe Ilish", "Aloo Bhaja"] },
+        { "day": "Saturday", "dishes": ["Bhaat", "Mutton Kosha", "Mishti Doi"] },
+        { "day": "Sunday", "dishes": ["Bhaat", "Cholar Dal", "Luchi", "Begun Bhaja"] }
+      ]
+    },
+    {
+      "id": "punjabi-rasoi",
+      "name": "Punjabi Rasoi",
+      "cuisine": "Punjabi",
+      "pricePerTiffin": 160,
+      "isVeg": true,
+      "rating": 4.4,
+      "description": "Ghee-laden parathas, sarso da saag and a tall glass of lassi from a Punjabi family in Sion.",
+      "deliverySlots": ["12:00 PM – 1:30 PM", "7:30 PM – 9:00 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Makki Di Roti", "Sarson Da Saag", "Lassi"] },
+        { "day": "Tuesday", "dishes": ["Paratha", "Dal Fry", "Jeera Rice", "Salad"] },
+        { "day": "Wednesday", "dishes": ["Roti", "Paneer Bhurji", "Dal Tadka"] },
+        { "day": "Thursday", "dishes": ["Paratha", "Chana Masala", "Lassi"] },
+        { "day": "Friday", "dishes": ["Roti", "Malai Kofta", "Pulao", "Raita"] },
+        { "day": "Saturday", "dishes": ["Paratha", "Rajma Chawal", "Salad"] },
+        { "day": "Sunday", "dishes": ["Aloo Paratha", "Chole", "Lassi", "Gulab Jamun"] }
+      ]
+    },
+    {
+      "id": "chennai-express-tiffin",
+      "name": "Chennai Express Tiffin",
+      "cuisine": "Tamil",
+      "pricePerTiffin": 115,
+      "isVeg": true,
+      "rating": 4.7,
+      "description": "Tangy, pepper-forward Tamil home cooking — poriyal, kootu and rasam packed piping hot.",
+      "deliverySlots": ["12:00 PM – 1:30 PM", "8:00 PM – 9:00 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Rice", "Sambar", "Beans Poriyal", "Appalam"] },
+        { "day": "Tuesday", "dishes": ["Rice", "Rasam", "Potato Poriyal", "Curd"] },
+        { "day": "Wednesday", "dishes": ["Rice", "Vatha Kuzhambu", "Cabbage Poriyal"] },
+        { "day": "Thursday", "dishes": ["Rice", "Kootu", "Tomato Rasam", "Appalam"] },
+        { "day": "Friday", "dishes": ["Lemon Rice", "Curd", "Poriyal"] },
+        { "day": "Saturday", "dishes": ["Rice", "Mor Kuzhambu", "Poriyal"] },
+        { "day": "Sunday", "dishes": ["Rice", "Sambar", "Poriyal", "Payasam"] }
+      ]
+    },
+    {
+      "id": "lucknowi-handi",
+      "name": "Lucknowi Handi",
+      "cuisine": "Awadhi",
+      "pricePerTiffin": 190,
+      "isVeg": false,
+      "rating": 4.9,
+      "description": "Fragrant Awadhi biryanis and kormas by a family that has cooked in Lucknow since the 1950s.",
+      "deliverySlots": ["1:00 PM – 2:30 PM", "8:00 PM – 9:30 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Awadhi Chicken Biryani", "Raita", "Salad"] },
+        { "day": "Tuesday", "dishes": ["Mutton Korma", "Sheermal", "Salad"] },
+        { "day": "Wednesday", "dishes": ["Chicken Pulao", "Shami Kebab", "Raita"] },
+        { "day": "Thursday", "dishes": ["Galouti Kebab", "Warqi Paratha", "Salad"] },
+        { "day": "Friday", "dishes": ["Chicken Biryani", "Raita", "Salad"] },
+        { "day": "Saturday", "dishes": ["Mutton Biryani", "Raita", "Shahi Tukda"] },
+        { "day": "Sunday", "dishes": ["Chicken Korma", "Naan", "Raita"] }
+      ]
+    },
+    {
+      "id": "rajasthani-rasoi",
+      "name": "Rajasthani Rasoi",
+      "cuisine": "Rajasthani",
+      "pricePerTiffin": 125,
+      "isVeg": true,
+      "rating": 4.6,
+      "description": "Dal baati churma, gatte ki sabzi and bajre ki roti from a Marwari kitchen in Thane.",
+      "deliverySlots": ["12:00 PM – 1:30 PM", "8:00 PM – 9:00 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Bajre Ki Roti", "Dal", "Gatte Ki Sabzi", "Chaas"] },
+        { "day": "Tuesday", "dishes": ["Roti", "Papad Ki Sabzi", "Dal", "Chaas"] },
+        { "day": "Wednesday", "dishes": ["Roti", "Ker Sangri", "Dal", "Churma"] },
+        { "day": "Thursday", "dishes": ["Roti", "Besan Gatta", "Dal", "Salad"] },
+        { "day": "Friday", "dishes": ["Bajra Roti", "Dal Baati Churma"] },
+        { "day": "Saturday", "dishes": ["Roti", "Aloo Mangodi", "Dal", "Chaas"] },
+        { "day": "Sunday", "dishes": ["Puri", "Dal Baati Churma", "Gatte Ki Sabzi"] }
+      ]
+    },
+    {
+      "id": "goan-sushegad",
+      "name": "Goan Sushegad",
+      "cuisine": "Goan",
+      "pricePerTiffin": 170,
+      "isVeg": false,
+      "rating": 4.5,
+      "description": "Coconut-rich fish curry, prawn balchao and poi bread from a Goan home on the Konkan coast.",
+      "deliverySlots": ["12:00 PM – 2:00 PM", "7:30 PM – 9:00 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Rice", "Fish Curry", "Poi", "Salad"] },
+        { "day": "Tuesday", "dishes": ["Rice", "Prawn Balchao", "Poi"] },
+        { "day": "Wednesday", "dishes": ["Rice", "Chicken Xacuti", "Poi"] },
+        { "day": "Thursday", "dishes": ["Rice", "Sol Kadhi", "Fried Fish", "Salad"] },
+        { "day": "Friday", "dishes": ["Rice", "Prawn Curry", "Poi"] },
+        { "day": "Saturday", "dishes": ["Rice", "Goan Fish Thali", "Sol Kadhi"] },
+        { "day": "Sunday", "dishes": ["Rice", "Pork Vindaloo", "Poi", "Bebinca"] }
+      ]
+    },
+    {
+      "id": "kerala-kayal",
+      "name": "Kerala Kayal",
+      "cuisine": "Kerala",
+      "pricePerTiffin": 145,
+      "isVeg": false,
+      "rating": 4.8,
+      "description": "Coconut, curry leaf and black pepper — Sadya-style thalis from a family in Kochi.",
+      "deliverySlots": ["12:30 PM – 2:00 PM", "8:00 PM – 9:30 PM"],
+      "weeklyMenu": [
+        { "day": "Monday", "dishes": ["Rice", "Sambar", "Thoran", "Pickle"] },
+        { "day": "Tuesday", "dishes": ["Appam", "Chicken Stew", "Salad"] },
+        { "day": "Wednesday", "dishes": ["Rice", "Fish Molee", "Thoran"] },
+        { "day": "Thursday", "dishes": ["Rice", "Parippu Curry", "Beans Mezhukkupuratti"] },
+        { "day": "Friday", "dishes": ["Rice", "Chicken Curry", "Puttu", "Kadala"] },
+        { "day": "Saturday", "dishes": ["Rice", "Meen Curry", "Thoran", "Payasam"] },
+        { "day": "Sunday", "dishes": ["Puttu", "Kadala Curry", "Egg Roast", "Pappadam"] }
+      ]
+    }
+  ]
+}
